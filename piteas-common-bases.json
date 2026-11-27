@@ -1,10 +1,10 @@
 {
   "name": "Piteas Common Tokens",
-  "timestamp": "2026-08-31T02:13:19.436Z",
+  "timestamp": "2026-11-27T02:13:19.436Z",
   "version": {
     "major": 1,
     "minor": 0,
-    "patch": 12
+    "patch": 13
   },
   "list": [
     "NATIVE",
