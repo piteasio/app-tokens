@@ -89,16 +89,16 @@
       "label": "USDL"
     },
     {
+      "address": "0x600136dA8cc6D1Ea07449514604dc4ab7098dB82",
+      "label": "CST"
+    },
+    {
       "address": "0xeB6b7932Da20c6D7B3a899D5887d86dfB09A6408",
       "label": "PXDC"
     },
     {
       "address": "0x1FE0319440A672526916C232EAEe4808254Bdb00",
       "label": "HEXDC"
-    },
-    {
-      "address": "0x9663c2d75ffd5F4017310405fCe61720aF45B829",
-      "label": "PHUX"
     },
     {
       "address": "0xCA35638A3fdDD02fEC597D8c1681198C06b23F58",
@@ -109,16 +109,20 @@
       "label": "SOLIDX"
     },
     {
-      "address": "0x4Eb7C1c05087f98Ae617d006F48914eE73fF8D2A",
-      "label": "XGAME"
-    },
-    {
       "address": "0x1D177CB9EfEEa49A8B97ab1C72785a3A37ABc9Ff",
       "label": "F㉾D"
     },
     {
-      "address": "0x94534EeEe131840b1c0F61847c572228bdfDDE93",
-      "label": "pTGC"
+      "address": "0x463413c579D29c26D59a65312657DFCe30D545A1",
+      "label": "BILL"
+    },
+    {
+      "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "label": "pUSDC"
+    },
+    {
+      "address": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "label": "pUSDT"
     }
   ]
 }
