@@ -1,10 +1,10 @@
 {
     "name": "Piteas Tokens",
-    "timestamp": "2026-11-20T03:15:19.436Z",
+    "timestamp": "2026-12-01T03:15:19.436Z",
     "version": {
         "major": 2,
         "minor": 3,
-        "patch": 20
+        "patch": 21
     },
     "tokens": [
         {
@@ -4222,6 +4222,46 @@
             "symbol": "FUPA",
             "decimals": 18,
             "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0xB41cEb0d0316e6c330b2Dd982779a4030C8FeDeB.png"
+        },
+        {
+            "chainId": 369,
+            "name": "PulseChain Cash",
+            "address": "0xA4dB26f930b8Dae7C3f8bA6546484cdD3dc51be0",
+            "symbol": "CASH",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0xA4dB26f930b8Dae7C3f8bA6546484cdD3dc51be0.png"
+        },
+        {
+            "chainId": 369,
+            "name": "Liberty Coin",
+            "address": "0x3905f9Aa638EfDe3c7629A4bC8214432a54c127e",
+            "symbol": "LBS",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x3905f9Aa638EfDe3c7629A4bC8214432a54c127e.png"
+        },
+        {
+            "chainId": 369,
+            "name": "Liberty Lend",
+            "address": "0xF49f8d574663B04b9510876E82c15eB10e8eE078",
+            "symbol": "LEND",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0xF49f8d574663B04b9510876E82c15eB10e8eE078.png"
+        },
+        {
+            "chainId": 369,
+            "name": "Winter Protocol",
+            "address": "0x1Ac4691e8b308a7E01C1ed9611D198590bf3e18f",
+            "symbol": "WINTER",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x1Ac4691e8b308a7E01C1ed9611D198590bf3e18f.png"
+        },
+        {
+            "chainId": 369,
+            "name": "Mr. Owl",
+            "address": "0xFa5755d0e2E178E00C146ba205a4E7b8826e6f4a",
+            "symbol": "OWL",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0xFa5755d0e2E178E00C146ba205a4E7b8826e6f4a.png"
         }
     ],
     "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/b64902ec5dabeb212d5c856bcd9c215cb44d1c7e/piteas-icon.svg"
