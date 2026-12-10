@@ -4262,6 +4262,62 @@
             "symbol": "OWL",
             "decimals": 18,
             "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0xFa5755d0e2E178E00C146ba205a4E7b8826e6f4a.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0xBd19C9ad50365B259Cd57615a543930a6bB4d247",
+            "name": "CashX Lending",
+            "symbol": "CXL",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0xBd19C9ad50365B259Cd57615a543930a6bB4d247.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x85FF20FAa59f7d47fEA7382334F5d3b51A0D4C45",
+            "name": "CashX USD",
+            "symbol": "cxUSD",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x85FF20FAa59f7d47fEA7382334F5d3b51A0D4C45.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0xD947b662876aAaAD199826d985Dee35cad569989",
+            "name": "Hex Bond Rewards",
+            "symbol": "HBR",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0xD947b662876aAaAD199826d985Dee35cad569989.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x5eA9674085a81e653FF087B4b86FaAe564a267be",
+            "name": "Hex Bond Rewards Premium",
+            "symbol": "HBRP",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x5eA9674085a81e653FF087B4b86FaAe564a267be.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0xB4FD57E92483c895743503B77827948643C30BBA",
+            "name": "Hex Bond Millionaires Club",
+            "symbol": "HBMC",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0xB4FD57E92483c895743503B77827948643C30BBA.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x35945EeCbfAe039f012e372368d6de59Cf635cF8",
+            "name": "Hex Bond Rehypothecation",
+            "symbol": "HBBR",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x35945EeCbfAe039f012e372368d6de59Cf635cF8.png"
+        },
+        {
+            "chainId": 369,
+            "address": "0x3E867fb407854bd652DA176F5aaE2d309Fa6EDD4",
+            "name": "Hex Bond E",
+            "symbol": "HBE",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x3E867fb407854bd652DA176F5aaE2d309Fa6EDD4.png"
         }
     ],
     "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/b64902ec5dabeb212d5c856bcd9c215cb44d1c7e/piteas-icon.svg"
