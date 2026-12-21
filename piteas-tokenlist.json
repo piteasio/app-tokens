@@ -1,10 +1,10 @@
 {
     "name": "Piteas Tokens",
-    "timestamp": "2026-12-14T03:15:19.436Z",
+    "timestamp": "2026-12-21T03:15:19.436Z",
     "version": {
         "major": 2,
         "minor": 3,
-        "patch": 23
+        "patch": 24
     },
     "tokens": [
         {
@@ -4342,6 +4342,22 @@
             "symbol": "BULLY",
             "decimals": 18,
             "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x47ffF442211F96Ec48b9325a1005b12Be27978eA.png"
+        },
+        {
+            "chainId": 369,
+            "name": "PNS",
+            "address": "0x1E0bbbd12207279fA8e6919EF27139849022032e",
+            "symbol": "PNS",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x1E0bbbd12207279fA8e6919EF27139849022032e.png"
+        },
+        {
+            "chainId": 369,
+            "name": "ZKX Wallet",
+            "address": "0x714713Acfb9dDf22Ef6843274d0337a1C2F4d286",
+            "symbol": "ZKX",
+            "decimals": 18,
+            "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/main/token-logo/0x714713Acfb9dDf22Ef6843274d0337a1C2F4d286.png"
         }
     ],
     "logoURI": "https://raw.githubusercontent.com/piteasio/app-tokens/b64902ec5dabeb212d5c856bcd9c215cb44d1c7e/piteas-icon.svg"
